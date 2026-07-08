@@ -14,7 +14,7 @@ I am a detail-oriented developer focused on building scalable backend architectu
 - **Languages:** Python, Java, JavaScript / TypeScript, SQL, Lua
 - **Backend & APIs:** Spring Boot, FastAPI, Flask, REST Architecture
 - **Frontend:** React, HTML/CSS
-- **Tools & Databases:** PostgreSQL, Git, Docker, Microsoft SharePoint
+- **Tools & Databases:** PostgreSQL, Git, Docker
 
 #### Featured Projects
 * **Satellite Management System:** A distributed simulation utilizing microservices (Spring Boot & FastAPI) and a React/CesiumJS frontend.
