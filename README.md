@@ -23,4 +23,3 @@ I am a detail-oriented developer focused on building scalable backend architectu
 
 #### 📫 Let's Connect!
 - [LinkedIn](https://linkedin.com/in/patryk-wroblewski-software)
-- Email: patryk.wroblewski@poczta.onet.pl
